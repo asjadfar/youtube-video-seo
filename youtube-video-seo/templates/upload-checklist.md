@@ -6,13 +6,14 @@ thumbnail at the approval gate below.
 
 ## 1. Brief
 
-- [ ] Video type: [ ] Long-form (16:9, 1280x720, 3–5 min)  [ ] Short (60 s, portrait 9:16)
+- [ ] Niche: ________________________________________________
+- [ ] Video type: [ ] Long-form (16:9)  [ ] Short (60 s, portrait 9:16)
 - [ ] Topic: ________________________________________________
-- [ ] Learning goal (one per video): ________________________________________________
+- [ ] Promise — what the viewer gets (one per video): ________________________________________________
 - [ ] Audience: ________________________________________________
 - [ ] Main keyword: ________________________________________________
 - [ ] Supporting keywords (3–5): ________________________________________________
-- [ ] What is actually in the video (animals / numbers / colors / letters, in order):
+- [ ] What is actually in the video (sections / scenes / steps, in order):
       ________________________________________________
 - [ ] Playlist: ________________________________________________
 - [ ] Thumbnail source (frame / photo, who makes it): ________________________________________________
@@ -35,7 +36,7 @@ thumbnail at the approval gate below.
 ## 3. Description
 
 - [ ] Main keyword + promise in the first 2 lines
-- [ ] Learning goal written in plain words, matching the real video
+- [ ] Promise/topic written in plain words, matching the real video
 - [ ] Timestamps checked against the real video (long-form only):
       first timestamp 0:00, at least 3 timestamps, at least 10 seconds apart
 - [ ] Links only as the owner approved
@@ -67,7 +68,7 @@ Tags (5–15, main keyword first, no duplicates, no stuffing):
 
 ## 5. Thumbnail
 
-- [ ] One clear subject (the bunny, or the animal / topic of the video)
+- [ ] One clear subject (the product, result, place, face or topic of the video)
 - [ ] Text is 3–5 words maximum: ________________________________________________
 - [ ] Text readable at phone size
 - [ ] High contrast (subject stands out from the background)

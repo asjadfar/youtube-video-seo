@@ -2,7 +2,7 @@
 
 Fill in every bracket. No placeholder is ever published. Shorts
 descriptions are short: the keyword and the promise in the first
-2 lines, one line about what the Short teaches, the channel link,
+2 lines, one line about what the Short covers, the channel link,
 and 2–3 hashtags. No timestamps — a 60-second video needs none.
 
 Target length: at least 100 characters. Score the finished
@@ -10,21 +10,21 @@ description with `scripts/check_seo.py`.
 
 ---
 
-[Main keyword as a natural first sentence — what the Short teaches, with Bunny.]
-[One sentence with the promise: what the viewer will learn in 60 seconds.]
+[Main keyword as a natural first sentence — what the Short covers.]
+[One sentence with the promise: what the viewer gets in 60 seconds.]
 
-[One line about what happens in the Short — the animal, number, color
-or letter, and which friend appears. Only what is actually in the Short.]
+[One line about what actually happens in the Short — the tip, result,
+moment or lesson. Only what is really in it.]
 
-Watch more with Bunny:
-[Channel link — https://www.youtube.com/@BunnySoundsKids]
-[Playlist link for this series, if the owner wants it here]
+Watch more:
+[Channel link]
+[Playlist / matching long-form link, if the owner wants it here]
 
-[Channel hashtag] [Topic hashtag] [Learning hashtag]
+[Channel hashtag] [Topic hashtag] [Niche hashtag]
 
 ---
 
-## Worked example — Shorts cut of "Count 1 to 10 with Bunny"
+## Worked example (kids' learning) — Shorts cut of "Count 1 to 10 with Bunny"
 
 Title: Count 1 to 10 for Kids | Fun with Bunny
 Main keyword: count 1 to 10 for kids
@@ -45,7 +45,7 @@ https://www.youtube.com/@BunnySoundsKids
 ## Checklist for this description
 
 - [ ] Main keyword in the first 2 lines
-- [ ] Promise in the first 2 lines — what the viewer will learn
+- [ ] Promise in the first 2 lines — what the viewer gets
 - [ ] One line about what is actually in the Short — nothing more
 - [ ] No timestamps (Shorts do not need them)
 - [ ] Links only as the owner approved — no link that was not given
@@ -62,3 +62,22 @@ https://www.youtube.com/@BunnySoundsKids
 | Thumbnail | Custom 1280x720 thumbnail uploaded | Best frame chosen in YouTube Studio; first 1–2 seconds must show the subject |
 | End screens / cards | Yes — last 20 seconds, 1–2 cards | No — closing line points to the next Short instead |
 | Title | Full keyword phrase, under 60 characters | Shorter and punchier, keyword first |
+
+---
+
+## Worked example (tutorial Short) — one quick tip
+
+Title: Shopify Payments Setup | 60-Second Checklist
+Main keyword: shopify payments setup
+
+Shopify payments setup in 60 seconds — the 4 checks before your first
+real order. Full step-by-step video is linked below.
+
+Turn it on, add your payout account, set the schedule, run a test
+order. Skip the test order and your first customer finds the problem.
+
+Watch more:
+[Channel link]
+[Matching long-form video link]
+
+#ShopifyTutorial #ShopifyTips #EcommerceTips
